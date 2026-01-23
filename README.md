@@ -10,12 +10,10 @@ A modern, responsive recruitment marketing web template built with:
 ## Features
 - Fully responsive layout
 - Animated mega navigation
-- Interactive Upload CV & Contact modals
+- Upload CV & Contact modals with success feedback
 - Clean, modern UI inspired by provided Figma
-- Accessible and mobile-first design
 
 ## Getting Started
-
 ```bash
 npm install
 npm run dev
